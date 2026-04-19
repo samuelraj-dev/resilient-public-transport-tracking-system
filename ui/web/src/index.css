@@ -1,0 +1,48 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-ink: #121826;
+  --bg-deep: #1a2233;
+  --panel: rgba(24, 31, 47, 0.82);
+  --panel-strong: rgba(18, 24, 38, 0.9);
+  --panel-soft: rgba(255, 248, 238, 0.08);
+  --line: rgba(214, 200, 180, 0.22);
+  --line-strong: rgba(214, 200, 180, 0.36);
+  --text-main: #f3efe7;
+  --text-soft: #cbbfae;
+  --text-faint: #9f9587;
+  --accent: #c98f5a;
+  --accent-soft: #e0b17b;
+  --success: #6f9d87;
+  --warning: #c7a35d;
+  --danger: #b56a63;
+  --shadow-lg: 0 24px 60px rgba(4, 8, 17, 0.36);
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: "Avenir Next", "Segoe UI", "Trebuchet MS", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(201, 143, 90, 0.16), transparent 28%),
+    radial-gradient(circle at 85% 18%, rgba(111, 157, 135, 0.12), transparent 22%),
+    linear-gradient(180deg, #20283a 0%, #111723 100%);
+  color: var(--text-main);
+}
+
+#root {
+  display: flex;
+  height: 100%;
+  width: 100%;
+}

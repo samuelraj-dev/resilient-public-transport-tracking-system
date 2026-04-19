@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+.npm/
+
+# Build
+dist/
+build/
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.classpath
+
+# OS
+Thumbs.db
+.vscode
+*.sublime-workspace
+
+# Temp
+tmp/
+temp/
+*.tmp
+
+# Docker
+.docker/
+docker-compose.override.yml
+
+# Testing
+coverage/
+.nyc_output/
+
+# MQTT
+mosquitto.log
+mosquitto.pid
+
+.codex
+
+PLAN.md

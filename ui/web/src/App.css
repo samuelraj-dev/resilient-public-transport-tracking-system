@@ -1,0 +1,163 @@
+.app-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 18% 18%, rgba(201, 143, 90, 0.15), transparent 30%),
+    radial-gradient(circle at 82% 14%, rgba(111, 157, 135, 0.12), transparent 24%),
+    linear-gradient(180deg, #1d2535 0%, #101621 100%);
+}
+
+.map-section {
+  flex: 1;
+  min-width: 0;
+  padding: 16px;
+}
+
+.map-stack {
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.map-container {
+  width: 100%;
+  flex: 1;
+  min-height: 0;
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-lg);
+}
+
+.map-overlays {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 700;
+  display: grid;
+  gap: 8px;
+}
+
+.trust-indicator,
+.predictive-banner {
+  padding: 9px 13px;
+  border-radius: 14px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  backdrop-filter: blur(10px);
+  color: var(--text-main);
+  border: 1px solid var(--line);
+}
+
+.trust-live {
+  background: rgba(111, 157, 135, 0.22);
+}
+
+.trust-estimated {
+  background: rgba(199, 163, 93, 0.2);
+}
+
+.trust-stale {
+  background: rgba(181, 106, 99, 0.24);
+}
+
+.predictive-banner {
+  background: rgba(24, 31, 47, 0.78);
+}
+
+.comparison-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  height: 100%;
+}
+
+.map-pane {
+  position: relative;
+  height: 100%;
+  border-right: 1px solid var(--line);
+}
+
+.map-pane:last-child {
+  border-right: none;
+}
+
+.map-pane-title {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 650;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  background: rgba(18, 24, 38, 0.74);
+  color: var(--text-main);
+  border: 1px solid var(--line);
+}
+
+.map-pane-disconnected {
+  filter: grayscale(0.8) brightness(0.72);
+}
+
+.pane-disconnect-banner {
+  position: absolute;
+  inset: 0;
+  z-index: 680;
+  display: grid;
+  place-items: center;
+  background: rgba(12, 17, 26, 0.5);
+  color: #f0d0cb;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.dashboard-section {
+  width: 430px;
+  border-left: 1px solid var(--line);
+  background: transparent;
+  padding: 16px 16px 16px 0;
+}
+
+.leaflet-container {
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+}
+
+@media (max-width: 768px) {
+  .app-container {
+    flex-direction: column;
+  }
+
+  .map-section {
+    padding: 10px;
+  }
+
+  .comparison-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .map-pane {
+    border-right: none;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .map-pane:last-child {
+    border-bottom: none;
+  }
+
+  .dashboard-section {
+    width: 100%;
+    height: 48vh;
+    border-left: none;
+    border-top: 1px solid var(--line);
+    padding: 0 12px 12px;
+  }
+}
